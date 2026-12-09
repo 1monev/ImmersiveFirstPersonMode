@@ -35,12 +35,10 @@ Go to **[Releases](../../releases)** and download the zip for your game:
 ## 🔧 Installation
 
 1. Unzip the file.
-2. Copy the folder inside into your AddOns folder:
+2. Copy the `ImmersiveFirstPersonMode` folder into your AddOns folder:
    - Retail: `World of Warcraft\_retail_\Interface\AddOns\`
    - 3.3.5a: `World of Warcraft\Interface\AddOns\`
 3. Restart the game. In the addon list it shows up as **Immersive First Person Mode**.
-
-> The folder inside the zip is called `DaggerfallHands`, the mod's original project name. Keep that name, or the addon won't load.
 
 ## 🎮 How to use
 
