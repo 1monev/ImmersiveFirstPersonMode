@@ -1,6 +1,6 @@
 # Immersive First Person Mode
 
-**Play World of Warcraft in true first person.** Hand-drawn hands, knives, a bow and a horse on your screen, animated for every cast, attack and kick, and combined with WoW's own spell effects.
+**Play World of Warcraft in true first person.** Daggerfall-style hands, knives, a bow and a horse on your screen, animated for every cast, attack and kick, and combined with WoW's own spell effects.
 
 Works on **Retail (12.x)** and **Wrath of the Lich King (3.3.5a)**.
 
@@ -68,7 +68,7 @@ Ideas for new weapons, animations or features are very welcome.
 
 ## ☕ Support the project
 
-This mod is free. Every sprite is custom-made and every animation is tested by hand in game, which takes a lot of time. Making it also costs me monthly subscriptions to AI tools and other software.
+This mod is free. On top of the original Daggerfall sprites, I make custom sprites and edit existing ones, and test every animation by hand in game, which takes a lot of time. Making it also costs me monthly subscriptions to AI tools and other software.
 
 If you enjoy it and want to help me keep it going, you can support me here:
 
@@ -82,4 +82,4 @@ Gameplay videos, showcases and update news: **[youtube.com/@2MONEV](https://www.
 
 ---
 
-*Art style inspired by The Elder Scrolls II: Daggerfall.*
+*Some of the sprites come from The Elder Scrolls II: Daggerfall (by Bethesda). The rest are custom-made or edited in the same style.*
