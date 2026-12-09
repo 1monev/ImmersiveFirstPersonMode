@@ -80,4 +80,4 @@ Gameplay videos, showcases and update news: **[youtube.com/@2MONEV](https://www.
 
 ---
 
-*Some of the sprites come from The Elder Scrolls II: Daggerfall (by Bethesda). The rest are custom-made or edited in the same style.*
+*Some of the sprites come from The Elder Scrolls II: Daggerfall (by Bethesda). The rest are custom-made and edited in a similar style.*
