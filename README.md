@@ -1,56 +1,85 @@
 # Immersive First Person Mode
 
-A World of Warcraft addon that turns the game into a first-person experience with hand-drawn, Daggerfall-style hands, combined with WoW's own spell effects.
+**Play World of Warcraft in true first person.** Hand-drawn hands, knives, a bow and a horse on your screen, animated for every cast, attack and kick, and combined with WoW's own spell effects.
 
-Available for **Retail (12.x)** and **Wrath of the Lich King (3.3.5a)**.
+Works on **Retail (12.x)** and **Wrath of the Lich King (3.3.5a)**.
 
-🎥 See it in action on my YouTube channel: **[youtube.com/@2MONEV](https://www.youtube.com/@2MONEV)**
+[![YouTube](https://img.shields.io/badge/YouTube-@2MONEV-red?logo=youtube)](https://www.youtube.com/@2MONEV)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-yellow?logo=buymeacoffee)](https://buymeacoffee.com/makotojo10)
 
-> **Work in progress:** this mod is an ongoing project and will keep getting updates. Some minor bugs may occur. More weapons and features are planned for future versions.
+> 🛠️ **Work in progress:** this mod is an ongoing project and will keep getting updates. Some minor bugs may occur. More weapons and features are on the way.
 
-## Features
+---
 
-- First-person hands for casting, with the element (fire, frost, nature, lightning, arcane, holy, shadow) picked from the spell, so it works for every class
-- Melee animations: punches, knife slashes and kicks
-- Bow shooting animation
-- Horse riding view
-- Stealth and Vanish animations
-- Skin and sleeve colours you can choose, matched across every animation (casting, knives, bow)
-- Several sprite sets: pixel art, smoothed, classic and upscaled
-- Lots of options: size, position, opacity, animation speed, walking sway, palm glow and more
+## ✨ Features
 
-## Download
+- **Casting hands for every class.** The element (fire, frost, nature, lightning, arcane, holy, shadow) is picked from the spell automatically.
+- **Melee:** punches, knife slashes and kicks
+- **Bow:** a full shooting animation
+- **Horse riding** view while mounted
+- **Stealth and Vanish** animations
+- **Eating and drinking** animations
+- **Your own colours:** pick a skin and sleeve colour, and it's matched across every animation (casting, knives, bow)
+- **Several art styles:** pixel art, smoothed, classic and upscaled
+- **Lots of options:** size, position, opacity, animation speed, walking sway, palm glow and more
 
-Go to **[Releases](../../releases)** and download the zip for your game version:
+## 📥 Download
 
-- `ImmersiveFirstPersonMode-1.0-retail.zip` for Retail
-- `ImmersiveFirstPersonMode-1.0-wotlk-3.3.5a.zip` for Wrath of the Lich King 3.3.5a
+Go to **[Releases](../../releases)** and download the zip for your game:
 
-## Installation
+| Game version | File |
+|---|---|
+| Retail (12.x) | `ImmersiveFirstPersonMode-1.0-retail.zip` |
+| Wrath of the Lich King (3.3.5a) | `ImmersiveFirstPersonMode-1.0-wotlk-3.3.5a.zip` |
+
+## 🔧 Installation
 
 1. Unzip the file.
-2. Put the `DaggerfallHands` folder into `World of Warcraft\_retail_\Interface\AddOns\` (Retail) or `World of Warcraft\Interface\AddOns\` (3.3.5a).
-3. Restart the game.
+2. Copy the folder inside into your AddOns folder:
+   - Retail: `World of Warcraft\_retail_\Interface\AddOns\`
+   - 3.3.5a: `World of Warcraft\Interface\AddOns\`
+3. Restart the game. In the addon list it shows up as **Immersive First Person Mode**.
 
-The folder must be called `DaggerfallHands`. Don't rename it.
+> The folder inside the zip is called `DaggerfallHands`, the mod's original project name. Keep that name, or the addon won't load.
 
-## How to use
+## 🎮 How to use
 
-- Minimap button: left-click opens the menu, right-click turns the hands on or off
-- `/dfh` opens the menu
-- `/dfh on` or `/dfh off` turns the hands on or off
-- `/dfh fp` zooms into first person and turns the hands on (again to zoom out and turn them off)
-- Key bindings are under Esc > Key Bindings
+| Action | How |
+|---|---|
+| Open the menu | Minimap button (left-click) or `/dfh` |
+| Hands on / off | Minimap button (right-click), or `/dfh on` / `/dfh off` |
+| Jump into first person | `/dfh fp` (again to zoom back out) |
+| Key bindings | Esc > Key Bindings > Immersive First Person Mode |
 
-## Bugs and suggestions
+## 🐞 Bugs and suggestions
 
-Found a bug or have an idea? Please open an issue in the **[Issues](../../issues)** tab. Tell me your game version (Retail or 3.3.5a), your class, and what happened. If you got an error message, copy or screenshot it. Suggestions for new weapons, animations or features are very welcome.
+Found a bug or have an idea? Open an issue in the **[Issues](../../issues)** tab and include:
 
-## Coming in future updates
+- your game version (Retail or 3.3.5a)
+- your class
+- what happened, and a screenshot of any error message
+
+Ideas for new weapons, animations or features are very welcome.
+
+## 🗺️ Coming in future updates
 
 - More weapons
 - Bug fixes and improvements based on your reports
 
-## YouTube
+## ☕ Support the project
 
-Gameplay videos and updates: **[youtube.com/@2MONEV](https://www.youtube.com/@2MONEV)**
+This mod is free. Every sprite is custom-made and every animation is tested by hand in game, which takes a lot of time. Making it also costs me monthly subscriptions to AI tools and other software.
+
+If you enjoy it and want to help me keep it going, you can support me here:
+
+**☕ [buymeacoffee.com/makotojo10](https://buymeacoffee.com/makotojo10)**
+
+Any support is hugely appreciated. Thank you! ❤️
+
+## 📺 YouTube
+
+Gameplay videos, showcases and update news: **[youtube.com/@2MONEV](https://www.youtube.com/@2MONEV)**
+
+---
+
+*Art style inspired by The Elder Scrolls II: Daggerfall.*
