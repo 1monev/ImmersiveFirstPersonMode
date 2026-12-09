@@ -4,6 +4,10 @@ A World of Warcraft addon that turns the game into a first-person experience wit
 
 Available for **Retail (12.x)** and **Wrath of the Lich King (3.3.5a)**.
 
+🎥 See it in action on my YouTube channel: **[youtube.com/@2MONEV](https://www.youtube.com/@2MONEV)**
+
+> **Work in progress:** this mod is an ongoing project and will keep getting updates. Some minor bugs may occur. More weapons and features are planned for future versions.
+
 ## Features
 
 - First-person hands for casting, with the element (fire, frost, nature, lightning, arcane, holy, shadow) picked from the spell, so it works for every class
@@ -37,3 +41,16 @@ The folder must be called `DaggerfallHands`. Don't rename it.
 - `/dfh on` or `/dfh off` turns the hands on or off
 - `/dfh fp` zooms into first person and turns the hands on (again to zoom out and turn them off)
 - Key bindings are under Esc > Key Bindings
+
+## Bugs and suggestions
+
+Found a bug or have an idea? Please open an issue in the **[Issues](../../issues)** tab. Tell me your game version (Retail or 3.3.5a), your class, and what happened. If you got an error message, copy or screenshot it. Suggestions for new weapons, animations or features are very welcome.
+
+## Coming in future updates
+
+- More weapons
+- Bug fixes and improvements based on your reports
+
+## YouTube
+
+Gameplay videos and updates: **[youtube.com/@2MONEV](https://www.youtube.com/@2MONEV)**
